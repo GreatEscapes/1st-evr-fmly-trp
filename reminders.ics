@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Family trip//Reminders//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Türkiye trip
+BEGIN:VEVENT
+UID:trip-main-0@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261210T073000
+DTEND:20261210T074500
+SUMMARY:🇹🇷 Trip: International Driving Licence + passports
+DESCRIPTION:Drivers: apply on the MOI UAE app today (delivery 1–14 days). Everyone: passports valid until mid-May 2027 or later with a blank page.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: International Driving Licence + passports
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-main-1@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261211T073000
+DTEND:20261211T074500
+SUMMARY:🇹🇷 Trip: travel insurance + hire cars
+DESCRIPTION:Buy travel insurance for everyone. Confirm the hire cars with child seats and a credit card in the driver's name. Jumu'ah Mubarak.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: travel insurance + hire cars
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-main-2@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261212T073000
+DTEND:20261212T074500
+SUMMARY:🇹🇷 Trip: eSIMs + warm layers
+DESCRIPTION:Buy eSIMs and install them at home. Finish the thermals and fleeces shopping.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: eSIMs + warm layers
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-main-3@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261213T073000
+DTEND:20261213T074500
+SUMMARY:🇹🇷 Trip: money
+DESCRIPTION:Tell your bank you're travelling. Get some lira or euros in small notes.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: money
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-main-4@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261215T073000
+DTEND:20261215T074500
+SUMMARY:🇹🇷 Trip: apps + offline maps
+DESCRIPTION:Download Diyanet\, Google Translate (Turkish offline) and offline Google Maps for Kalkan\, Cappadocia and Ankara. Save booking PDFs on your phone.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: apps + offline maps
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-main-5@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261216T073000
+DTEND:20261216T074500
+SUMMARY:🇹🇷 Trip: weigh the bags
+DESCRIPTION:8 kg cabin and 25 kg checked. Power banks in the cabin bag only. Check online check-in for XQ209.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: weigh the bags
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-main-6@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261217T073000
+DTEND:20261217T074500
+SUMMARY:🇹🇷 Trip: last checks
+DESCRIPTION:Passports\, visas\, licences\, medicines\, chargers. Early night tomorrow: we fly at 03:50 on Saturday.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Trip: last checks
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-main-7@greatescapes.github.io
+DTSTAMP:20261209T000000Z
+DTSTART:20261218T073000
+DTEND:20261218T074500
+SUMMARY:🇹🇷 Travel day!
+DESCRIPTION:Hudhaifah flies this morning. We leave for Dubai airport around midnight. Don't forget the travel dua 🤲
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇹🇷 Travel day!
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
